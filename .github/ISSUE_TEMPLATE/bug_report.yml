@@ -1,0 +1,64 @@
+name: 问题反馈 / Bug Report
+description: 报告程序崩溃、渲染异常、物理异常、SDK 或文档错误 / Report a bug or regression
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请确认**不要上传受版权保护的第三方 `.pmx` / `.vmd` / `.fx` 模型或动作文件**。
+        *Thanks for reporting! Please do not attach copyrighted third-party `.pmx` / `.vmd` / `.fx` assets.*
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 所属模块 / Area
+      options:
+        - MDA 编辑器 · 现代引擎 (D3D12 / Modern V2)
+        - MDA 编辑器 · 传统引擎 (D3D9 / MME)
+        - Yukiori 底座 / SDK (运行时、动画、物理、格式)
+        - 插件系统 (Plugin API 3)
+        - 构建 / CI / 文档
+        - 其他 / Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 运行环境 / Environment
+      description: 操作系统、显卡型号与驱动、.NET SDK 版本、源码提交 SHA 或版本号
+      placeholder: |
+        - OS: Windows 11 24H2 x64
+        - GPU: ...
+        - Version / Commit: main@xxxxxxx
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤 / Steps to Reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: 预期结果与实际结果 / Expected vs Actual Behavior
+      placeholder: |
+        - 预期 / Expected:
+        - 实际 / Actual:
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志、截图或补充说明 / Logs, Screenshots, or Context
+      description: 请隐去本机路径中的个人用户名及敏感信息
+    validations:
+      required: false

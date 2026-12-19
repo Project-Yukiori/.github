@@ -1,0 +1,40 @@
+name: 功能提案 / Feature or RFC Proposal
+description: 提出新功能建议、架构演进或体验改进 / Suggest a feature, enhancement, or RFC
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: 关联方向 / Area
+      options:
+        - Yukiori 通用底座（运行时 / 动画 / 物理 / 资产）
+        - 现代渲染与画风（D3D12 / Modern V2 / IBL / 光追）
+        - MDA 编辑器与创作者工作流
+        - Plugin API 3 插件能力
+        - 文档与工具链
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: 使用场景与动机 / Use Case & Motivation
+      description: 希望解决什么痛点？面向创作者还是开发者？
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案 / Proposed Solution
+      description: 简要描述期望的交互、API 契约或架构边界
+    validations:
+      required: true
+
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: 兼容性与边界考虑 / Compatibility & Trade-offs
+      description: 是否影响旧工程（`.pma`/`.pmc`/`.pmm`）、现有 SDK 契约、性能或第三方依赖？
+    validations:
+      required: false

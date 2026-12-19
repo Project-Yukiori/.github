@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 在线文档站 / Documentation
+    url: https://luochenyukitsune.github.io/miku-dance-advance/
+    about: 创作者入门、完整用户指南、Yukiori 接入与 Plugin API 3 文档
+  - name: Yukiori & MDA 总路线图 / Roadmap (#65)
+    url: https://github.com/luochenYukitsune/miku-dance-advance/issues/65
+    about: 查看分阶段重构进度、验收清单与后续规划
