@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="574" viewBox="0 0 1080 574" role="img" aria-labelledby="title desc">
+  <title id="title">Yukiori · Target architecture / 雪织目标架构</title>
+  <desc id="desc">MDA uses Timeline. An external host can use Realtime. Both depend on a shared runtime, which uses animation, physics and neutral character and scene data. Formats and renderers access the same data independently. 箭头指向依赖。时间轴和实时驱动共用运行时。动画求值、物理接口与中立数据各自独立，格式与资产、渲染器均可直接使用角色与场景数据。</desc>
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="0.5"><stop stop-color="#293f83"/><stop offset="1" stop-color="#255f87"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.15" fill="#b7cae9"/></pattern>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; text-anchor: middle; }
+      .heading, .main { font-size: 24px; font-weight: 600; } .main { font-size: 27px; }
+      .sub { font-size: 19px; font-weight: 500; } .input { font-size: 18px; font-weight: 500; }
+      .brand { font-size: 17px; font-weight: 700; letter-spacing: 4px; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1078" height="572" rx="25" fill="#f7faff" stroke="#c0cfea" stroke-width="1.6"/>
+  <rect x="21" y="160" width="1038" height="394" rx="18" fill="#edf3ff" stroke="#c0cfea" stroke-width="1.6"/>
+  <rect x="22" y="161" width="1036" height="392" rx="17" fill="url(#dots)" opacity="0.58"/>
+  <rect x="472" y="206" width="136" height="43" rx="16" fill="#edf3ff"/>
+  <text x="542" y="234" class="brand" fill="#536f9e">YUKIORI</text>
+  <g id="MDA" transform="translate(258 64)">
+    <rect x="-202" y="-42" width="404" height="84" rx="15" fill="#ffffff" stroke="#c0cfea" stroke-width="1.6"/>
+    <g transform="translate(-156 0)" stroke="#304f9f" stroke-width="2.5" fill="none" stroke-linejoin="round">
+      <path d="M-22 -14H22 M-22 13H22 M-20 -14v6 M-10 -14v5 M10 -14v5 M20 -14v6 M0 -21v42"/>
+      <path d="M0 -6 8 2 0 10 -8 2Z" fill="#304f9f"/>
+    </g>
+    <text x="24" y="-3" class="heading" fill="#1b2a48">MDA editor</text>
+    <text x="24" y="25" class="sub" fill="#425b80">MDA 编辑器</text>
+  </g>
+  <g id="ExternalHost" transform="translate(822 64)">
+    <rect x="-202" y="-42" width="404" height="84" rx="15" fill="#ffffff" stroke="#c0cfea" stroke-width="1.6"/>
+    <path d="M-178 2h10l6-16 10 30 7-19 4 5h10" stroke="#08675f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="24" y="-3" class="heading" fill="#1b2a48">External host</text>
+    <text x="24" y="25" class="sub" fill="#425b80">外部实时程序</text>
+  </g>
+  <text x="277" y="139" class="input" fill="#304f9f">Seek to frame · 定位与回跳</text>
+  <text x="841" y="139" class="input" fill="#08675f">Time step + events · 时间增量与事件</text>
+  <g id="dependencies">
+    <g id="MDA-to-Timeline"><path d="M103 106V175" stroke="#6382cd" stroke-width="2.8" fill="none"/><path d="M96 171h14l-7 12Z" fill="#6382cd"/></g>
+    <g id="ExternalHost-to-Realtime"><path d="M667 106V175" stroke="#30948b" stroke-width="2.8" fill="none"/><path d="M660 171h14l-7 12Z" fill="#30948b"/></g>
+    <g id="Timeline-to-Runtime"><path d="M258 272V280Q258 299 277 299H439Q457 299 457 316V324" stroke="#6382cd" stroke-width="2.8" fill="none"/><path d="M450 320h14l-7 12Z" fill="#6382cd"/></g>
+    <g id="Realtime-to-Runtime"><path d="M822 272V280Q822 299 803 299H641Q623 299 623 316V324" stroke="#30948b" stroke-width="2.8" fill="none"/><path d="M616 320h14l-7 12Z" fill="#30948b"/></g>
+    <g id="Runtime-to-Animation"><path d="M365 377H317" stroke="#617da8" stroke-width="2.8" fill="none"/><path d="M321 370v14l-12-7Z" fill="#617da8"/></g>
+    <g id="Runtime-to-Physics"><path d="M715 377H763" stroke="#617da8" stroke-width="2.8" fill="none"/><path d="M759 370v14l12-7Z" fill="#617da8"/></g>
+    <g id="Runtime-to-SceneData"><path d="M540 422V437" stroke="#617da8" stroke-width="2.8" fill="none"/><path d="M533 434h14l-7 12Z" fill="#617da8"/></g>
+    <g id="FormatsAssets-to-SceneData"><path d="M309 490H357" stroke="#617da8" stroke-width="2.8" fill="none"/><path d="M353 483v14l12-7Z" fill="#617da8"/></g>
+    <g id="Renderer-to-SceneData"><path d="M771 490H723" stroke="#617da8" stroke-width="2.8" fill="none"/><path d="M727 483v14l-12-7Z" fill="#617da8"/></g>
+  </g>
+  <g id="Timeline" transform="translate(258 228)">
+    <rect x="-202" y="-45" width="404" height="90" rx="16" fill="#e1ebff" stroke="#6382cd" stroke-width="1.6"/>
+    <text x="0" y="-4" class="heading" fill="#304f9f">Timeline</text>
+    <text x="0" y="26" class="sub" fill="#304f9f">时间轴驱动</text>
+  </g>
+  <g id="Realtime" transform="translate(822 228)">
+    <rect x="-202" y="-45" width="404" height="90" rx="16" fill="#d8f5f1" stroke="#30948b" stroke-width="1.6"/>
+    <text x="0" y="-4" class="heading" fill="#08675f">Realtime</text>
+    <text x="0" y="26" class="sub" fill="#08675f">运行时驱动</text>
+  </g>
+  <g id="Runtime" transform="translate(540 377)">
+    <rect x="-175" y="-45" width="350" height="90" rx="16" fill="url(#ice)" stroke="none" stroke-width="1.6"/>
+    <text x="0" y="-4" class="main" fill="#ffffff">Shared runtime</text>
+    <text x="0" y="26" class="sub" fill="#ffffff">共享运行时</text>
+  </g>
+  <g id="Animation" transform="translate(178 377)">
+    <rect x="-131" y="-45" width="262" height="90" rx="16" fill="#ffffff" stroke="#c0cfea" stroke-width="1.6"/>
+    <text x="0" y="-4" class="heading" fill="#1b2a48">Animation</text>
+    <text x="0" y="26" class="sub" fill="#425b80">动画求值</text>
+  </g>
+  <g id="Physics" transform="translate(902 377)">
+    <rect x="-131" y="-45" width="262" height="90" rx="16" fill="#ffffff" stroke="#c0cfea" stroke-width="1.6"/>
+    <text x="0" y="-4" class="heading" fill="#1b2a48">Physics API</text>
+    <text x="0" y="26" class="sub" fill="#425b80">物理接口</text>
+  </g>
+  <g id="SceneData" transform="translate(540 490)">
+    <rect x="-175" y="-45" width="350" height="90" rx="16" fill="#ffffff" stroke="#c0cfea" stroke-width="1.6"/>
+    <text x="0" y="-4" class="heading" fill="#1b2a48">Character &amp; scene data</text>
+    <text x="0" y="26" class="sub" fill="#425b80">中立的角色与场景数据</text>
+  </g>
+  <g id="FormatsAssets" transform="translate(178 490)">
+    <rect x="-131" y="-45" width="262" height="90" rx="16" fill="#ffffff" stroke="#c0cfea" stroke-width="1.6"/>
+    <text x="0" y="-4" class="heading" fill="#1b2a48">Formats &amp; assets</text>
+    <text x="0" y="26" class="sub" fill="#425b80">格式与资产</text>
+  </g>
+  <g id="Renderer" transform="translate(902 490)">
+    <rect x="-131" y="-45" width="262" height="90" rx="16" fill="#ffffff" stroke="#c0cfea" stroke-width="1.6"/>
+    <text x="0" y="-4" class="heading" fill="#1b2a48">Renderers</text>
+    <text x="0" y="26" class="sub" fill="#425b80">渲染器 · Modern / Classic</text>
+  </g>
+</svg>
