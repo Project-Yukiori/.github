@@ -12,6 +12,8 @@ An open-source foundation for virtual characters and scenes.<br>面向虚拟角�
 
 [English](#english) · [中文](#中文)　|　[Source](https://github.com/luochenYukitsune/miku-dance-advance) · [Docs](https://luochenyukitsune.github.io/miku-dance-advance/) · [Roadmap](https://github.com/luochenYukitsune/miku-dance-advance/issues/65)
 
+Search QQ groups for **976311629** to join the conversation. · 在 QQ 中搜索群号，申请加入交流群。
+
 </div>
 
 ## Target architecture · 目标架构
